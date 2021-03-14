@@ -21,6 +21,7 @@
 |---|---|---|
 |`id`|integer|not null, primary_key|
 |`description`|text|not null|
+|`location`|string|not null, indexed|
 |`photos`|array|not null|
 |`spot_type`|string|not null|
 |`details`|hash|not null|
@@ -30,7 +31,7 @@
 |`updated_at`|datetime|not null|
 
 * `host_id` references `users`
-* index on `host_id`
+* index on `host_id` and `location`
 
 ## `Reviews`
 |Column Name|Data Type|Details|
