@@ -5,13 +5,15 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
+* `/user-profile`
+  * `UsersBookings`
 * `/spots`
   * `SpotsIndex`
     * `SpotsIndexItem`
 * `/spots/:spotId`
   * `SpotListing`
     * `SpotIndexItem`
-* `/reviews/new`
-  * `ReviewForm`
+      * `ReviewForm`
+      * `SpotReviews`
 
 
