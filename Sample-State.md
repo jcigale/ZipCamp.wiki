@@ -5,7 +5,8 @@
       1: {
         id: 1,
         description: 'beautiful spot by the lake',
-        location: 'Long Lake, NY',
+        longitude: 'some numbers',
+        latitude: 'some numbers',
         spot_type: 'tent',
         details: {...},
         activities: [swimming, hiking, ...],
@@ -14,7 +15,8 @@
       2: {
         id: 2,
         description: 'RV site up in the mountains',
-        location: 'Lake Placid, NY',
+        longitude: 'some numbers',
+        latitude: 'some numbers',
         spot_type: 'RV',
         details: {...},
         activities: [hiking, skiing, ...],
@@ -23,7 +25,8 @@
       3: {
         id: 3,
         description: 'tranquil cabin in the woods',
-        location: 'Cranberry Lake, NY',
+        longitude: 'some numbers',
+        latitude: 'some numbers',
         spot_type: 'cabin',
         details: {...},
         activities: [swimming, hiking, ...],
@@ -50,6 +53,22 @@
         email: 'tgabs@gmail.com',
       },
    },
+   bookings: {
+      1: {
+        id: 1,
+        start_date: '8/20/2020', 
+        end_date: '8/28/2020', 
+        user_id: 2,
+        spot_id: 1,
+      },
+      2: {
+        id: 1,
+        start_date: '8/12/2020',
+        end_date: '8/23/2020', 
+        user_id: 1,
+        spot_id: 2,
+      },
+   },  
    reviews: {
       1: {
         id: 1,
@@ -67,7 +86,7 @@
         author_id: 1,
         spot_id: 2,
       },
-   }  
+   },  
  }
   ui: {
     loading: true/false,
