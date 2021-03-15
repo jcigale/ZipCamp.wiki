@@ -22,8 +22,8 @@
 |---|---|---|
 |`id`|integer|not null, primary_key|
 |`description`|text|not null|
-|`longitude`|string|not null, indexed|
-|`latitude`|string|not null, indexed|
+|`longitude`|string|not null|
+|`latitude`|string|not null|
 |`photos`|array|not null|
 |`spot_type`|string|not null|
 |`details`|hash|not null|
