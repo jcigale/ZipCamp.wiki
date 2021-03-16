@@ -28,12 +28,8 @@
 |`spot_type`|string|not null|
 |`details`|hash|not null|
 |`activities`|array|optional|
-|`host_id`|integer|not null, foreign_key, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-
-* `host_id` references `users`
-* index on `host_id` and `location`
 
 ## `Reviews`
 |Column Name|Data Type|Details|
