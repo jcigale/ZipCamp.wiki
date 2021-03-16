@@ -5,7 +5,7 @@
 
 ### `users`
 * `POST /api/users` - sign up
-* `GET /api/users` - get users
+* `GET /api/users/:id` - get a user
 * `PATCH /api/users/:id/edit` - edit profile
 
 ### `sessions`
