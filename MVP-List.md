@@ -5,7 +5,6 @@
 > * Users can use a demo login to try the site
 > * Users can't use certain features without logging in (bookings, listings, & reviews)
 ### 3. Spots
-> * Signed in hosts can create listings for spots
 > * Users can view listed spots
 ### 4. Bookings
 > * Signed users can book spots
