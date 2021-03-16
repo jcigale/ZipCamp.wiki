@@ -10,7 +10,7 @@
 
 ### `sessions`
 * `POST /api/session` - login 
-* `POST /api/session` - logout
+* `DELETE /api/session` - logout
 
 ### `spots`
 * `GET /api/spots` - returns relevant spots
